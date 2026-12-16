@@ -1,0 +1,44 @@
+
+.form-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.form-card form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.form-card input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.form-card button,
+.section-header button {
+  padding: 11px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-card button[type="button"] {
+  background: #64748b;
+}
+
+.error {
+  color: #dc2626;
+}
+
+@media (max-width: 650px) {
+  .form-card form {
+    grid-template-columns: 1fr;
+  }
+}
